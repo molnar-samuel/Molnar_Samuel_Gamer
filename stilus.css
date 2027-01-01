@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Verdana, sans-serif;
+    color: beige;
+    font-size: 10pt;
+    margin: 0px;
+    padding: 0px;
+    background-image: url("kepek/black.png");
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgb(211, 211, 211);
+    color: black;
+    display: grid;
+    grid-template-areas: 
+        "h"
+        "n"
+        "a"
+        "f";
+}
+
+header {
+    grid-area: h;
+    background-image: url("kepek/game.jpg");
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    grid-area: n;
+    background-color: rgb(51, 51, 51);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    border-right: 1px solid #555;
+}
+
+nav li a {
+    display: block;
+    color: beige;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px 20px;
+}
+
+nav li:hover {
+    background-color: orange;
+}
+
+article {
+    grid-area: a;
+    padding: 20px;
+}
+
+article h1 {
+    font-size: 15px;
+    margin-top: 0;
+}
+
+article p {
+    text-align: justify;
+    font-size: 10px;
+}
+
+article img {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    max-width: 250px;
+}
+
+article ul {
+    list-style-type: square;
+}
+
+footer {
+    grid-area: f;
+    background-color: orange;
+    color: black;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 10px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media screen and (max-width: 700px) {
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        border-right: none;
+        border-bottom: 1px solid #555;
+    }
+
+    article img {
+        float: none;
+        display: block;
+        margin: 10px auto;
+    }
+}
